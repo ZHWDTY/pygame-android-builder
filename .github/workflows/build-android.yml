@@ -1,0 +1,15 @@
+name: Android Build Environment Check
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check build environment
+        run: |
+          echo "Checking GitHub Actions environment..."
+          uname -a
+          python3 --version
+          git --version
